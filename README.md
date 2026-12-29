@@ -1,7 +1,18 @@
+<p align="center">
+  <img src="AppIcon60x60%402x.png" width="120">
+</p>
+
 # PULSE - Fitness App
 
 Free offline fitness app for Android and iOS.
 Workouts, no ads, no internet needed.
+
+## Screenshots
+
+<p align="center">
+  <img src="IMG_20261229_195220.png" width="250">
+  <img src="IMG_20261229_195202.png" width="250">
+</p>
 
 ## Features
 - Daily workout plans
